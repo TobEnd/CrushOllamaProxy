@@ -1,0 +1,3 @@
+[submodule "CrushOllamaProxy"]
+	path = CrushOllamaProxy
+	url = https://gitea.tobjend.de/tobi/ollama-crush-proxy.git

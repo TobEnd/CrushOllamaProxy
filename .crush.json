@@ -1,0 +1,60 @@
+{
+  "$schema": "https://charm.land/crush.json",
+  "providers": {
+    "ollama": {
+      "name": "Local Ollama",
+      "base_url": "http://localhost:5000/v1",
+      "type": "openai",
+      "models": [
+        {
+          "name": "Mistral Latest",
+          "id": "mistral:latest",
+          "context_window": 32768,
+          "default_max_tokens": 16000
+        },
+        {
+          "name": "Llama3 Latest",
+          "id": "llama3:latest",
+          "context_window": 8192,
+          "default_max_tokens": 16000
+        },
+        {
+          "name": "Qwen3 Coder 30B",
+          "id": "qwen3-coder:30b",
+          "context_window": 32768,
+          "default_max_tokens": 16000
+        },
+        {
+          "name": "Qwen2.5 Coder 14B",
+          "id": "qwen2.5-coder:14b",
+          "context_window": 32768,
+          "default_max_tokens": 16000
+        },
+        {
+          "name": "Qwen2.5 Coder 1.5B",
+          "id": "qwen2.5-coder:1.5b",
+          "context_window": 32768,
+          "default_max_tokens": 16000
+        },
+        {
+          "name": "Codestral 22B",
+          "id": "codestral:22b",
+          "context_window": 32768,
+          "default_max_tokens": 16000
+        },
+        {
+          "name": "GPT OSS 20B",
+          "id": "gpt-oss:20b",
+          "context_window": 32768,
+          "default_max_tokens": 16000
+        },
+        {
+          "name": "Llama3.1 8B",
+          "id": "llama3.1:8b",
+          "context_window": 131072,
+          "default_max_tokens": 16000
+        }
+      ]
+    }
+  }
+}
